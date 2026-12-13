@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hnnu09.github.io/jiefengxp-vs-paid-amazon-tools/sitemap.xml

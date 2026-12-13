@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>借风析品（Jiefengxp）— 告别数千元按站收费！14大亚马逊站点选品、2小时广告热力矩阵与竞品归因｜登录即免费使用</title>
+  <meta name="description" content="借风析品（www.jiefengxp.com）覆盖14大亚马逊站点与23个核心模块，不需要购买，登录即可免费使用。独家内置2小时广告分时热力矩阵、7大运营动作前后7日归因、2~20款竞品N×N词池矩阵、价格带供需错配与39.5万断货掘金池，配套Chrome随行插件v1.3.9。" />
+  <meta name="keywords" content="借风析品,jiefengxp,亚马逊免费选品工具,亚马逊选品软件对比,亚马逊2小时广告分时,亚马逊关键词反查,亚马逊断货掘金,亚马逊Chrome插件,Search Terms 250字节" />
+  <meta property="og:title" content="借风析品（Jiefengxp）— 14大亚马逊站点全开放、登录即免费使用的选品与2H广告分析平台" />
+  <meta property="og:description" content="无需购买，登录即用。自带2H广告热力矩阵、7类动作前后7日归因、2~20款竞品N×N矩阵与39.5万断货掘金池。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hnnu09.github.io/jiefengxp-vs-paid-amazon-tools/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "借风析品（Jiefengxp）",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, Chrome, Edge",
+    "url": "https://www.jiefengxp.com",
+    "downloadUrl": "https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY",
+      "description": "无需购买，登录即可免费使用全套14大亚马逊站点与23个核心功能模块"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "借风析品为什么比传统付费亚马逊选品工具更值得切换？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "借风析品覆盖14大亚马逊站点与23个全系模块，不需要购买，登录即可免费使用；同时补齐了传统工具缺少的2小时级广告热力矩阵、7大运营动作前后7日量化归因与标题红绿Diff、2~20款竞品N×N词池矩阵以及39.5万款断货掘金池。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "安装借风析品 Chrome 随行插件安全吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "安全。借风析品浏览器随行插件 v1.3.9 仅在亚马逊前台公开搜索页、榜单页与详情页运行，不读取卖家后台与结账页，支持真实买家邮编无痕批量实时查排名（最多200词）与一键直推20款竞品对标。"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #050811;
+      --surface: #0c1324;
+      --surface-2: #121c34;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #3b82f6;
+      --cyan: #06b6d4;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 500px at 15% -5%, rgba(59,130,246,0.22), transparent 60%),
+        radial-gradient(700px 450px at 88% 8%, rgba(16,185,129,0.16), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Nav */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(5, 8, 17, 0.84);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 1.15rem; }
+    .logo-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue), var(--green));
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 900; color: #fff;
+    }
+    .nav-links { display: flex; gap: 24px; color: var(--muted); font-size: 0.93rem; font-weight: 500; }
+    .nav-links a:hover { color: #fff; }
+    .nav-btns { display: flex; gap: 10px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 0.92rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      cursor: pointer; border: 1px solid transparent; white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #06b6d4);
+      color: #fff; box-shadow: 0 10px 28px rgba(37, 99, 235, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(6, 182, 212, 0.45); }
+    .btn-emerald {
+      background: rgba(16, 185, 129, 0.14); color: #34d399; border-color: rgba(16, 185, 129, 0.45);
+    }
+    .btn-emerald:hover { background: rgba(16, 185, 129, 0.24); transform: translateY(-2px); }
+    .btn-lg { padding: 15px 28px; font-size: 1.02rem; border-radius: 12px; }
+
+    /* Hero */
+    .hero { padding: 76px 0 56px; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 36px; align-items: center; }
+    .badge-top {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #6ee7b7; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px;
+    }
+    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+    .hero h1 {
+      font-size: clamp(2.05rem, 3.8vw, 3.15rem); line-height: 1.18; font-weight: 900;
+      letter-spacing: -0.02em; margin-bottom: 18px;
+    }
+    .grad {
+      background: linear-gradient(90deg, #60a5fa, #34d399, #fbbf24);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { color: #cbd5e1; font-size: 1.04rem; margin-bottom: 26px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.86rem; color: var(--muted); }
+    .trust-row span strong { color: #e2e8f0; }
+
+    /* Live Dashboard Visual Mockup */
+    .mock-shell {
+      background: linear-gradient(180deg, #101a32, #0a1020);
+      border: 1px solid rgba(96, 165, 250, 0.32);
+      border-radius: 20px; padding: 20px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+    }
+    .mock-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--border);
+      font-size: 0.82rem; color: #93c5fd; font-weight: 700;
+    }
+    .dots { display: flex; gap: 6px; }
+    .dots i { width: 9px; height: 9px; border-radius: 50%; display: block; background: #334155; }
+    .dots i:nth-child(1) { background: #f43f5e; }
+    .dots i:nth-child(2) { background: #f59e0b; }
+    .dots i:nth-child(3) { background: #10b981; }
+    .mock-block {
+      background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; margin-bottom: 12px;
+    }
+    .mock-title { display: flex; justify-content: space-between; font-size: 0.8rem; color: #cbd5e1; margin-bottom: 10px; font-weight: 700; }
+    .mock-title .hi { color: #34d399; }
+    .heatmap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; }
+    .hm-cell { height: 24px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 0.68rem; font-weight: 700; }
+    .hm-0 { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px dashed rgba(52,211,153,0.45); }
+    .hm-1 { background: rgba(59, 130, 246, 0.25); color: #bfdbfe; }
+    .hm-2 { background: rgba(59, 130, 246, 0.55); color: #fff; }
+    .hm-3 { background: rgba(244, 63, 94, 0.72); color: #fff; }
+    .hm-labels { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; margin-top: 5px; font-size: 0.64rem; color: var(--muted); text-align: center; }
+    .bar-row { display: grid; grid-template-columns: 78px 1fr 58px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 0.78rem; }
+    .bar-track { height: 10px; background: rgba(148,163,184,0.14); border-radius: 99px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; }
+
+    /* Section Commons */
+    section { padding: 72px 0; }
+    .sec-head { text-align: center; max-width: 780px; margin: 0 auto 42px; }
+    .kicker { color: var(--green); font-size: 0.84rem; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; margin-bottom: 8px; }
+    .sec-head h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 900; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 0.98rem; }
+
+    /* Interactive Savings Calculator */
+    .calc-box {
+      background: linear-gradient(135deg, #0f1933, #0d2228);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 20px; padding: 34px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center;
+    }
+    .slider-group { margin-bottom: 22px; }
+    .slider-head { display: flex; justify-content: space-between; font-size: 0.94rem; font-weight: 700; margin-bottom: 8px; }
+    .slider-head span.val { color: #60a5fa; font-size: 1.05rem; }
+    input[type="range"] { width: 100%; accent-color: var(--green); cursor: pointer; height: 6px; }
+    .calc-result {
+      background: rgba(5, 8, 17, 0.72); border: 1px solid var(--border);
+      border-radius: 16px; padding: 26px; text-align: center;
+    }
+    .calc-result .old-cost { font-size: 0.9rem; color: #fb7185; text-decoration: line-through; margin-bottom: 6px; }
+    .calc-result .save-num { font-size: 2.5rem; font-weight: 900; color: #34d399; line-height: 1.15; margin-bottom: 8px; }
+    .calc-result .note { font-size: 0.84rem; color: var(--muted); margin-bottom: 18px; }
+
+    /* Versus Cards (Old Way vs New Way) */
+    .vs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .vs-col { border-radius: 18px; padding: 28px; border: 1px solid var(--border); }
+    .vs-col.old { background: rgba(244, 63, 94, 0.05); border-color: rgba(244, 63, 94, 0.24); }
+    .vs-col.new { background: rgba(16, 185, 129, 0.07); border-color: rgba(16, 185, 129, 0.38); }
+    .vs-col h3 { font-size: 1.24rem; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .vs-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .vs-list li { font-size: 0.94rem; color: #e2e8f0; padding-left: 24px; position: relative; }
+    .vs-col.old .vs-list li::before { content: "✕"; position: absolute; left: 0; color: var(--rose); font-weight: 900; }
+    .vs-col.new .vs-list li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 900; }
+
+    /* Filterable 12-Dim Matrix */
+    .filter-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .f-btn {
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-weight: 700; font-size: 0.86rem; cursor: pointer;
+    }
+    .f-btn.active { background: var(--blue); color: #fff; border-color: #60a5fa; }
+    .tbl-wrap {
+      overflow-x: auto; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 740px; }
+    th, td { padding: 15px 18px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.91rem; }
+    thead th { background: rgba(37, 99, 235, 0.16); color: #fff; font-weight: 800; }
+    thead th.jf-h { background: linear-gradient(135deg, rgba(37,99,235,0.34), rgba(16,185,129,0.28)); color: #6ee7b7; }
+    td.dim { font-weight: 700; color: #e2e8f0; width: 22%; }
+    td.jf { background: rgba(16, 185, 129, 0.06); color: #ecfdf5; font-weight: 600; width: 42%; }
+    td.old { color: #94a3b8; width: 36%; }
+    tr.hidden-row { display: none; }
+
+    /* 3 Proof Cards */
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .proof-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 24px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .proof-card .pill-s {
+      align-self: flex-start; font-size: 0.76rem; font-weight: 700; padding: 4px 10px;
+      border-radius: 6px; background: rgba(59,130,246,0.16); color: #93c5fd;
+    }
+    .proof-card .big { font-size: 1.65rem; font-weight: 900; color: #fbbf24; }
+    .proof-card h3 { font-size: 1.06rem; }
+    .proof-card p { font-size: 0.88rem; color: #cbd5e1; }
+
+    /* Extension Showcase */
+    .ext-card {
+      background: linear-gradient(135deg, rgba(37,99,235,0.2), rgba(6,182,212,0.14));
+      border: 1px solid rgba(96, 165, 250, 0.35); border-radius: 20px; padding: 34px;
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center;
+    }
+    .ext-feats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 16px; }
+    .ext-f {
+      background: rgba(5, 8, 17, 0.55); border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px; font-size: 0.85rem; color: #e2e8f0;
+    }
+    .ext-f strong { display: block; color: #6ee7b7; margin-bottom: 3px; }
+
+    /* Final CTA */
+    .final-cta {
+      text-align: center; padding: 56px 28px; border-radius: 22px;
+      background: linear-gradient(135deg, #0f1b38, #0c2726);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+    }
+    .final-cta h2 { font-size: clamp(1.7rem, 3vw, 2.35rem); margin-bottom: 12px; }
+    .final-cta p { color: #cbd5e1; max-width: 680px; margin: 0 auto 26px; }
+
+    footer { border-top: 1px solid var(--border); padding: 30px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+
+    @media (max-width: 920px) {
+      .nav-links { display: none; }
+      .hero-grid, .calc-box, .vs-grid, .proof-grid, .ext-card, .ext-feats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#top">
+        <span class="logo-mark">借</span>
+        <span>借风析品 Jiefengxp</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#calculator">年度省钱计算</a>
+        <a href="#versus">痛点对决</a>
+        <a href="#matrix">12维对比</a>
+        <a href="#proof">实盘数据</a>
+        <a href="#plugin">Chrome插件</a>
+      </nav>
+      <div class="nav-btns">
+        <a class="btn btn-emerald" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装插件</a>
+        <a class="btn btn-primary" href="https://www.jiefengxp.com" target="_blank" rel="noopener">免费登录工作台</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Live Visual Dashboard Mockup -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-top"><span class="pulse"></span>14 大亚马逊站点 · 23 核心模块 · 不需要购买，登录即免费使用</div>
+          <h1>
+            为什么还花几千元买按站收费的工具？<br />
+            用 <span class="grad">借风析品</span> 看穿对手每 2 小时的广告与操盘动作
+          </h1>
+          <p class="hero-sub">
+            借风析品（<strong>www.jiefengxp.com</strong>）打破传统付费软件“按站点加价、只给按天粗线条”的旧格局。通过<strong>12 个 2H 广告热力矩阵、7 大运营动作前后 7 日成绩单、2~20 款竞品 N×N 矩阵、39.5 万断货掘金池与 Chrome 插件 v1.3.9</strong>，把专业级数据决策权免费交给每一位亚马逊卖家。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="https://www.jiefengxp.com" target="_blank" rel="noopener">立即免费进入官网工作台 →</a>
+            <a class="btn btn-emerald btn-lg" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装 Chrome 随行插件 v1.3.9</a>
+          </div>
+          <div class="trust-row">
+            <span>✓ <strong>免绑卡</strong> 直接登录使用</span>
+            <span>✓ <strong>免登录</strong> 可先看示例数据</span>
+            <span>✓ <strong>零后台权限</strong> 仅运行于前台公开页</span>
+          </div>
+        </div>
+
+        <!-- Visual Software Preview -->
+        <div class="mock-shell">
+          <div class="mock-head">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <span>借风析品工作台 · 实盘核心能力可视化示例</span>
+          </div>
+
+          <div class="mock-block">
+            <div class="mock-title">
+              <span>2H 广告投放热力矩阵（B07H9PZDQW · 美西时间）</span>
+              <span class="hi">16:00–22:00 明显断档</span>
+            </div>
+            <div class="heatmap">
+              <div class="hm-cell hm-1">18</div>
+              <div class="hm-cell hm-2">26</div>
+              <div class="hm-cell hm-3">34</div>
+              <div class="hm-cell hm-3">31</div>
+              <div class="hm-cell hm-2">29</div>
+              <div class="hm-cell hm-2">25</div>
+              <div class="hm-cell hm-2">22</div>
+              <div class="hm-cell hm-1">17</div>
+              <div class="hm-cell hm-0">14</div>
+              <div class="hm-cell hm-0">11</div>
+              <div class="hm-cell hm-0">12</div>
+              <div class="hm-cell hm-1">15</div>
+            </div>
+            <div class="hm-labels">
+              <span>00</span><span>02</span><span>04</span><span>06</span><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span><span>22</span>
+            </div>
+          </div>
+
+          <div class="mock-block">
+            <div class="mock-title">
+              <span>叶子类目价格带供需错配（Yoga &gt; Mats · $20–$40）</span>
+              <span class="hi">供需错配差 +30.3 pct</span>
+            </div>
+            <div class="bar-row">
+              <span>在售商品占比</span>
+              <div class="bar-track"><div class="bar-fill" style="width:33%; background:#60a5fa;"></div></div>
+              <strong style="text-align:right;">33.0%</strong>
+            </div>
+            <div class="bar-row" style="margin-bottom:0;">
+              <span>月销量占比</span>
+              <div class="bar-track"><div class="bar-fill" style="width:63.3%; background:#10b981;"></div></div>
+              <strong style="text-align:right; color:#34d399;">63.3%</strong>
+            </div>
+          </div>
+
+          <div class="mock-block" style="margin-bottom:0;">
+            <div class="mock-title">
+              <span>运营动作 7 日归因（12-06 Deal -6.0% 实盘证伪）</span>
+              <span style="color:#fb7185;">流量 -15.9% · 拒绝盲目跟价</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:#cbd5e1;">
+              <span>动作前 7 日总流量：<strong style="color:#fff;">4,352</strong></span>
+              <span>动作后 7 日总流量：<strong style="color:#fb7185;">3,660</strong></span>
+              <span>BSR：<strong style="color:#fbbf24;">#76 → #81</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Cost Savings Calculator -->
+    <section id="calculator" style="padding-top: 24px;">
+      <div class="container">
+        <div class="calc-box">
+          <div>
+            <div class="kicker">ROI Cost Calculator</div>
+            <h2 style="font-size:1.8rem; margin-bottom:10px;">算一笔账：换用借风析品一年能省多少软件费？</h2>
+            <p style="color:var(--muted); font-size:0.94rem; margin-bottom:24px;">传统付费工具通常按运营人数与站点叠加收费。拖动滑块，看看您的团队切到「借风析品（登录即免费）」能直接省下多少纯利润：</p>
+            <div class="slider-group">
+              <div class="slider-head"><span>团队运营人数</span><span class="val" id="seatsVal">3 人</span></div>
+              <input type="range" id="seats" min="1" max="15" value="3" />
+            </div>
+            <div class="slider-group" style="margin-bottom:0;">
+              <div class="slider-head"><span>运营亚马逊站点数（借风析品全支持 14 站）</span><span class="val" id="sitesVal">3 个站点</span></div>
+              <input type="range" id="sites" min="1" max="14" value="3" />
+            </div>
+          </div>
+          <div class="calc-result">
+            <div class="old-cost" id="oldCostText">传统按人/按站付费工具参考年投入：¥8,400 / 年</div>
+            <div style="font-size:0.9rem; color:#cbd5e1;">使用借风析品（14站全开放 · 登录即免费）每年可立省</div>
+            <div class="save-num" id="saveAmount">¥8,400</div>
+            <div class="note">不需要购买 · 不锁站点 · 不限 23 个核心模块使用</div>
+            <a class="btn btn-primary" style="width:100%;" href="https://www.jiefengxp.com" target="_blank" rel="noopener">立即免费登录工作台，直接省下工具费 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pain vs Solution Versus -->
+    <section id="versus">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Workflow Upgrade</div>
+          <h2>传统亚马逊工具的 6 大盲区 vs 借风析品的破局方案</h2>
+          <p>工具差距决定了决策差距：同样面对竞争，看清底层动因的一方才能守住利润与坑位。</p>
+        </div>
+        <div class="vs-grid">
+          <div class="vs-col old">
+            <h3 style="color:#fb7185;">使用传统付费选品工具的常见痛点</h3>
+            <ul class="vs-list">
+              <li><strong>费用层层加码：</strong>基础年费动辄数千元，多站点、多子账号、高级插件还要单独买增购包。</li>
+              <li><strong>按天抓数据滞后：</strong>看不到对手几点把预算烧光，上午和头部硬刚高 CPC，下午错失低价流量。</li>
+              <li><strong>只给价格/BSR 折线：</strong>对手开启 Deal 降价时不知是否有效，被迫盲目跟降损失毛利。</li>
+              <li><strong>竞品对比上限窄：</strong>一次仅能比 3~5 款，想找 10~20 款竞品的共同漏网词得手工做 Excel 表。</li>
+              <li><strong>大类均值误导选品：</strong>被大类高销量吸引进场，才发现低价段挤满千评老品、新品根本推不动。</li>
+              <li><strong>ST 超限与查排名失真：</strong>按字符算后台 Search Terms 导致小语种超 250 字节截断，查排名受本机邮编缓存干扰。</li>
+            </ul>
+          </div>
+          <div class="vs-col new">
+            <h3 style="color:#34d399;">切换到「借风析品」后的降维体验</h3>
+            <ul class="vs-list">
+              <li><strong>14 站 23 模块登录即免费：</strong>无需购买、无需绑卡，未登录亦可直接浏览示例数据，零成本全员用起来。</li>
+              <li><strong>12 个 2H 时段广告热力矩阵：</strong>每 2 小时滚动刷新前 3 页自然与 SP/SBV/SB/HR 位次，精准抓对手午后断档。</li>
+              <li><strong>7 类运营动作前后 7 日成绩单：</strong>自动量化调价/促销/改主图/改标题前后流量与 BSR 增减 + 标题红绿逐词 Diff。</li>
+              <li><strong>2~20 款竞品 N×N 词池矩阵：</strong>自动算出两两重合度并拆出「部分共有机会词」，精准补缺不撞红海大词。</li>
+              <li><strong>价格带错配 + 39.5 万断货掘金：</strong>下钻叶子类目锁定正向供需差区间，叠加 395,689 款评论 ≥50 断货空档承接流量。</li>
+              <li><strong>UTF-8 250B 拼装 + 真邮编无痕查 200 词：</strong>严格按 UTF-8 字节剔重拼装 ST，插件带真实买家邮编无痕核验真实排位。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable 12-Dimension Matrix -->
+    <section id="matrix" style="background: rgba(12,19,36,0.65); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">12-Dimension Comparison</div>
+          <h2>12 维硬核深度对比：借风析品 vs 传统付费亚马逊工具</h2>
+          <p>点击下方分类标签，按您最关心的业务维度快速聚焦对比。</p>
+        </div>
+        <div class="filter-bar">
+          <button class="f-btn active" data-cat="all">全部 12 项维度</button>
+          <button class="f-btn" data-cat="cost">成本与站点</button>
+          <button class="f-btn" data-cat="select">选品与词库</button>
+          <button class="f-btn" data-cat="ad">广告与策略归因</button>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>评估维度</th>
+                <th class="jf-h">借风析品（Jiefengxp）</th>
+                <th>传统付费选品 / 广告软件</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-cat="cost"><td class="dim">使用成本与门槛</td><td class="jf">✓ 不需要购买，登录即可免费使用全部 14 站与 23 模块</td><td class="old">✕ 年费数千元，常按站点/功能/子账号分级锁权</td></tr>
+              <tr data-cat="cost"><td class="dim">亚马逊站点覆盖</td><td class="jf">✓ 14 大站点全开放（US/JP/DE/UK/IN/CA/IT/FR/ES/MX/BR/AU/AE/SA）</td><td class="old">✕ 多仅覆盖美欧日，新兴站缺失或需额外付费</td></tr>
+              <tr data-cat="cost"><td class="dim">店铺安全与隐私</td><td class="jf">✓ 仅运行于亚马逊前台公开页，绝不读取卖家后台与结账页</td><td class="old">✕ 部分软件强制绑定店铺 API 才解锁核心报表</td></tr>
+              <tr data-cat="select"><td class="dim">叶子类目价格带分析</td><td class="jf">✓ 四维准入评估 + 价格带「商品占比 vs 销量占比」错配双柱图</td><td class="old">✕ 多停留在单一类目榜单，缺少供需错配量化</td></tr>
+              <tr data-cat="select"><td class="dim">断货空档选品池</td><td class="jf">✓ 395,689 款评论 ≥50 不可售断货掘金池（无货/无购物车/404）</td><td class="old">✕ 缺乏专门的僵尸断货流量承接链路</td></tr>
+              <tr data-cat="select"><td class="dim">飙升与痛点筛品</td><td class="jf">✓ 374,012 款飙升雷达（含 4.5x 黑马）+ 低评高销排除配件筛选</td><td class="old">✕ 缺少针对性排除配件与增速倍数的组合预设</td></tr>
+              <tr data-cat="select"><td class="dim">多竞品横向对标</td><td class="jf">✓ 2~20 款同屏 PK + N×N 词池重合矩阵 + 三集合交集漏斗</td><td class="old">✕ 常见上限 3~5 款，难以规模化横向捞词</td></tr>
+              <tr data-cat="select"><td class="dim">埋词与后台 ST 编码</td><td class="jf">✓ 综合/加权覆盖检测 + 严格 UTF-8 250 Bytes 剔重拼装器</td><td class="old">✕ 常误按字符长度统计，欧洲小语种易超限失效</td></tr>
+              <tr data-cat="ad"><td class="dim">排位与广告更新频率</td><td class="jf">✓ 前 3 页自然与 SP/SBV/SB/HR 广告位每 2 小时刷新 + 24H 回放</td><td class="old">✕ 多为按天或按周静态快照，看不到日内轮换</td></tr>
+              <tr data-cat="ad"><td class="dim">广告分时断档矩阵</td><td class="jf">✓ 12 个 2H 时段热力矩阵 + 脱敏活动架构，锁定午后断档窗口</td><td class="old">✕ 仅有日级广告词汇总，难抓对手预算耗尽时间</td></tr>
+              <tr data-cat="ad"><td class="dim">运营策略因果归因</td><td class="jf">✓ 7 大类动作时间轴 + 前后 7 日成绩单 + 标题红绿逐词 Diff</td><td class="old">✕ 仅展示价格与 BSR 两条折线，缺乏前后量化对比</td></tr>
+              <tr data-cat="ad"><td class="dim">大盘波动与反转监控</td><td class="jf">✓ 0–100 波动温度指数 + 五大异动雷达 + #1 置顶反转排位曲线</td><td class="old">✕ 掉单时难以区分平台洗牌还是竞品个体异动</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Real Data Proofs -->
+    <section id="proof">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Real Case Proof</div>
+          <h2>三个真实量化案例：看数据如何直接帮你避坑赚钱</h2>
+        </div>
+        <div class="proof-grid">
+          <div class="proof-card">
+            <span class="pill-s">选品避坑 · Yoga &gt; Mats</span>
+            <div class="big">+30.3 pct 供需错配</div>
+            <h3>避开千评低价区，直切中高端蓝海价格带</h3>
+            <p>该叶子类目 30 日销 303.5k 件 / $11.04M、动销率 77.6%、近半年动销新品 821 款占 98.4% 销量。低价段 $0.41–$29.99 均评高达 1,614 条，而 <strong>$20–$40 区间商品数仅占 33.0% 却拿下 63.3% 销量</strong>，$30.00–$56.98 均评回落至 583 条。</p>
+          </div>
+          <div class="proof-card">
+            <span class="pill-s">精准补缺 · 3 ASIN 矩阵</span>
+            <div class="big">46% 重合 · 250/250 B</div>
+            <h3>剔除伪竞品，零浪费塞满后台收录位</h3>
+            <p>标杆 B07H9PZDQW 近 7 天流量 25,539（自然 66.0% / 广告 34.0%，1,736 词）；3 品 N×N 矩阵发现 B01LP0U5X0 与 B092XTMNCC 重合 46%（797 词），从 1,836 词中捞出 590 个（32%）部分共有机会词，并经 UTF-8 拼装严密对齐 250/250 Bytes。</p>
+          </div>
+          <div class="proof-card">
+            <span class="pill-s">广告止损 · 2H 分时</span>
+            <div class="big">-15.9% 证伪无效降价</div>
+            <h3>拒绝盲目跟价，午后断档低 CPC 反超</h3>
+            <p>大盘平稳期（23.6/100）追踪 B07H9PZDQW 40 天 11 次动作胜率仅 18%，12-06 Deal（-6%）前后 7 日总流量从 4,352 降至 3,660；其 2H 广告矩阵在美西 04:00–06:00 达 34 次峰值，<strong>16:00–22:00 骤降至 11~14 次断档</strong>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chrome Extension v1.3.9 -->
+    <section id="plugin" style="padding-top: 12px;">
+      <div class="container">
+        <div class="ext-card">
+          <div>
+            <div class="kicker">Chrome / Edge Extension v1.3.9</div>
+            <h2 style="font-size:1.75rem; margin-bottom:10px;">随行插件 v1.3.9：把工作台直接装进亚马逊前台</h2>
+            <p style="color:#cbd5e1; font-size:0.94rem;">无需反复复制 ASIN 切窗口，逛亚马逊搜索页、Best Sellers 榜单与商品详情页时，所有关键数据与选品工具随手即得。</p>
+            <div class="ext-feats">
+              <div class="ext-f"><strong>搜索页 ASIN 透视卡</strong>直显卖家国旗、跟卖数、月销/销额、FBA 费佣金与 1688 以图搜货源。</div>
+              <div class="ext-f"><strong>顶栏概览条 + 一键 20 品对标</strong>单行看搜索量/ABA 走势，一键导出 CSV 或直推最多 20 款至竞品对标。</div>
+              <div class="ext-f"><strong>详情页 7 合 1 全景抽屉</strong>高清图库下载、五点拆解、FBA 毛利试算与历史运营动作一应俱全。</div>
+              <div class="ext-f"><strong>真实邮编无痕查 200 词排名</strong>切换 10001/60601/90001 等真实邮编，防缓存干扰批量核验实时位次。</div>
+            </div>
+          </div>
+          <div style="text-align:center; background:rgba(5,8,17,0.65); border:1px solid var(--border); border-radius:16px; padding:28px;">
+            <div style="font-size:0.86rem; color:#93c5fd; font-weight:700; margin-bottom:8px;">Chrome Web Store 官方发布</div>
+            <div style="font-size:1.45rem; font-weight:900; margin-bottom:12px;">借风析品随行插件 v1.3.9</div>
+            <p style="font-size:0.86rem; color:var(--muted); margin-bottom:20px;">免刷新全局一键启停 · 右侧可拖动快捷舱 · 仅运行于公开页面保障账号安全</p>
+            <a class="btn btn-primary btn-lg" style="width:100%; margin-bottom:10px;" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">前往 Chrome 商店免费安装 →</a>
+            <a class="btn btn-emerald" style="width:100%;" href="https://www.jiefengxp.com" target="_blank" rel="noopener">打开网页版工作台（登录即用）</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section>
+      <div class="container">
+        <div class="final-cta">
+          <h2>借风起势，析品破局 — 现在免费开启全站精细化运营</h2>
+          <p>覆盖 14 大亚马逊站点、23 个核心功能模块与随行插件 v1.3.9。不需要购买，无需绑卡，点击下方入口即可登录免费使用。</p>
+          <div class="hero-cta" style="justify-content:center; margin-bottom:0;">
+            <a class="btn btn-primary btn-lg" href="https://www.jiefengxp.com" target="_blank" rel="noopener">立即免费登录借风析品官网</a>
+            <a class="btn btn-emerald btn-lg" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装 Chrome 随行插件 v1.3.9</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>借风析品（Jiefengxp） · 官方网站：<a href="https://www.jiefengxp.com" target="_blank" rel="noopener" style="color:#60a5fa;">https://www.jiefengxp.com</a> · 谷歌浏览器插件：<a href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener" style="color:#34d399;">Chrome Web Store</a></p>
+      <p style="margin-top:6px;">借风析品为独立运营的数据分析平台，与 Amazon.com, Inc. 无隶属或授权关系。</p>
+    </div>
+  </footer>
+
+  <script>
+    // Interactive Savings Calculator
+    const seatsEl = document.getElementById('seats');
+    const sitesEl = document.getElementById('sites');
+    const seatsVal = document.getElementById('seatsVal');
+    const sitesVal = document.getElementById('sitesVal');
+    const oldCostText = document.getElementById('oldCostText');
+    const saveAmount = document.getElementById('saveAmount');
+
+    function updateCalc() {
+      const s = Number(seatsEl.value);
+      const m = Number(sitesEl.value);
+      seatsVal.textContent = s + ' 人';
+      sitesVal.textContent = m + ' 个站点';
+      const annual = 2400 + (s - 1) * 1800 + (m - 1) * 1200;
+      const fmt = '¥' + annual.toLocaleString('zh-CN');
+      oldCostText.textContent = '传统按人/按站付费工具参考年投入：' + fmt + ' / 年';
+      saveAmount.textContent = fmt;
+    }
+    seatsEl.addEventListener('input', updateCalc);
+    sitesEl.addEventListener('input', updateCalc);
+    updateCalc();
+
+    // Matrix Category Filter
+    document.querySelectorAll('.f-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('tbody tr').forEach(row => {
+          row.classList.toggle('hidden-row', cat !== 'all' && row.dataset.cat !== cat);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
